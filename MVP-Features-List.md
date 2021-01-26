@@ -34,7 +34,7 @@
 ### 5. Map (Map)
 * Logged in users can see surf break locations on the map
 
-### Bonus 1. Mark Reviews (Subtasks)
+### Bonus 1. Comment on Reviews (Threads)
 * Mark reviews as funny, cool, useful etc.
 ### Bonus 2. Profile (Profile)
 * Build a User Profile
